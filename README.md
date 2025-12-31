@@ -38,12 +38,12 @@ An example configuration file (`settings.ini`) is included in the repository.
 - **Fixed configuration save/load system** - Configurations now properly save to and load from `settings.ini`
 - **Fixed crash on injection during gameplay** - Added timeouts and safety checks to prevent infinite loops
 - **Fixed menu initialization** - Added proper null pointer checks and exception handling
-- **Fixed Legitbot weapon selection** - Weapon-specific aimbot options now display correctly
+- **Debug prints terminal** - Outputs all debugging message to a terminal window
 - **Improved cleanup** - Proper hook cleanup on DLL unload to prevent crashes
 
 ### Known Issues
 
-- Legitbot may have issues when loading from existing `.ini` files with invalid weapon selection values
+- Legitbot have issues when loading from existing `.ini` files with invalid weapon selection values
 - Some menu options may need manual adjustment after loading old configuration files
 
 ## Disclaimer
